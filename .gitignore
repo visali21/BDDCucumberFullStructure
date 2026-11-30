@@ -1,0 +1,22 @@
+# Maven
+target/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# Logs
+*.log
+
+# Test reports
+test-output/
+surefire-reports/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IntelliJ (if used)
+.idea/
+*.iml
